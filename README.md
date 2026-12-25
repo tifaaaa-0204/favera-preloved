@@ -74,8 +74,8 @@ Proyek ini tidak memerlukan instalasi *package*, server backend, maupun basis da
 
 - **Website yang sudah di-deploy:** https://tifaaaa-0204.github.io/favera-preloved/
 - **Repository source code:** https://github.com/tifaaaa-0204/favera-preloved
-- **Video demo (maksimal 3 menit):** [Tempel link YouTube / Google Drive di sini]
-- **Dokumen ringkasan PDF (3 sampai 5 halaman):** [Tautan atau nama file PDF di folder docs/]
+- **Video demo (maksimal 3 menit):** [https://youtu.be/_5vJTT-5oMA]
+- **Dokumen ringkasan PDF (3 sampai 5 halaman):** [FAVERA-Ringkasan-Karya(1).pdf]
 
 Pastikan seluruh tautan dapat diakses oleh dewan juri selama penjurian.
 
